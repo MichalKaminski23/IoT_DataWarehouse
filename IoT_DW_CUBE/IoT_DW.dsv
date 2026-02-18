@@ -1,0 +1,235 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="6d856826-82ac-4ed7-9135-2c9c227eeb30" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>IoT_DW</ID>
+  <Name>IoT_DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>IoT_DW</DataSourceID>
+  <Schema>
+    <xs:schema id="IoT_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="IoT_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="1708be29-f3ef-4abe-b521-cf0fa4061064">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dw_dim_cropcycle" msprop:DbTableName="dim_cropcycle" msprop:FriendlyName="dim_cropcycle" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="d13795c8-2c38-4d1e-a7c5-0bff5299b510">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="cropcycle_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="cropcycle_id" msprop:DbColumnName="cropcycle_id" msprop:design-time-name="6a2e29bf-d981-4648-88d5-0ef6c83fcfa3" type="xs:int" />
+                  <xs:element name="crop_type" msprop:FriendlyName="crop_type" msprop:DbColumnName="crop_type" msprop:design-time-name="c16b0ae3-2722-450d-8165-bbbb43484882">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="farm_id" msprop:FriendlyName="farm_id" msprop:DbColumnName="farm_id" msprop:design-time-name="b0948d4d-00d0-4b0c-893f-7f9394784715">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="irrigation_type" msprop:FriendlyName="irrigation_type" msprop:DbColumnName="irrigation_type" msprop:design-time-name="51f75e5b-0df6-4326-896f-376d35af1b6b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="fertilizer_type" msprop:FriendlyName="fertilizer_type" msprop:DbColumnName="fertilizer_type" msprop:design-time-name="11c1ac75-5302-4d1f-a329-615d45029f11" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="pesticide_usage_ml" msprop:FriendlyName="pesticide_usage_ml" msprop:DbColumnName="pesticide_usage_ml" msprop:design-time-name="fa28efd8-c86b-4119-913f-8e6c7b7eed25" type="xs:double" minOccurs="0" />
+                  <xs:element name="sowing_date" msprop:FriendlyName="sowing_date" msprop:DbColumnName="sowing_date" msprop:design-time-name="009f87af-f870-4c09-8084-5bc9bc8112fc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="harvest_date" msprop:FriendlyName="harvest_date" msprop:DbColumnName="harvest_date" msprop:design-time-name="55d6ce3b-c347-4848-bbca-0f51eb1aaacc" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="total_days" msprop:FriendlyName="total_days" msprop:DbColumnName="total_days" msprop:design-time-name="36ddeb8d-7e73-44d9-8345-0e2db5219796" type="xs:int" minOccurs="0" />
+                  <xs:element name="yield_kg_per_hectare" msprop:FriendlyName="yield_kg_per_hectare" msprop:DbColumnName="yield_kg_per_hectare" msprop:design-time-name="7f19430e-795c-4638-9428-d0ab9b831081" type="xs:double" minOccurs="0" />
+                  <xs:element name="crop_disease_status" msprop:FriendlyName="crop_disease_status" msprop:DbColumnName="crop_disease_status" msprop:design-time-name="ea5b051a-996a-4377-bb3c-dba219fc2290" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_dim_date" msprop:DbTableName="dim_date" msprop:FriendlyName="dim_date" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="57779f34-dca2-4d75-a452-be2fb50a7e4a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="date_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="date_id" msprop:DbColumnName="date_id" msprop:design-time-name="396e7a00-58d7-4bc2-b61f-b5adce80db54" type="xs:int" />
+                  <xs:element name="full_date" msprop:FriendlyName="full_date" msprop:DbColumnName="full_date" msprop:design-time-name="16197faa-ab96-4a62-93d7-7523f2972abf">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="year_no" msprop:FriendlyName="year_no" msprop:DbColumnName="year_no" msprop:design-time-name="9c6a48fd-811c-4370-bd02-2e54bd195852" type="xs:short" />
+                  <xs:element name="month_no" msprop:FriendlyName="month_no" msprop:DbColumnName="month_no" msprop:design-time-name="8c994e8d-56ed-485e-a4c0-6055b73010b1" type="xs:unsignedByte" />
+                  <xs:element name="day_no" msprop:FriendlyName="day_no" msprop:DbColumnName="day_no" msprop:design-time-name="971a6e1d-c8e0-44f5-bccd-bb42b71ae291" type="xs:unsignedByte" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_dim_farm" msprop:DbTableName="dim_farm" msprop:FriendlyName="dim_farm" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="2a96fbc6-5bc3-498d-9f17-fac9056112f1">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="farm_id" msprop:FriendlyName="farm_id" msprop:DbColumnName="farm_id" msprop:design-time-name="25b4a325-68cc-4735-8d14-7574c4a9d39a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="region" msprop:FriendlyName="region" msprop:DbColumnName="region" msprop:design-time-name="99a87dc1-2806-4948-b359-6de079fe34bb">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="latitude" msprop:FriendlyName="latitude" msprop:DbColumnName="latitude" msprop:design-time-name="8ee2670f-b3fb-41eb-bae9-1ae7fdcda1ce" type="xs:decimal" />
+                  <xs:element name="longitude" msprop:FriendlyName="longitude" msprop:DbColumnName="longitude" msprop:design-time-name="a2ca4925-3ee7-4a5d-b992-64861902583e" type="xs:decimal" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_dim_sensor" msprop:DbTableName="dim_sensor" msprop:FriendlyName="dim_sensor" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="979fbd2c-f3dd-4880-a3a2-e1cb9dc764d2">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="sensor_id" msprop:FriendlyName="sensor_id" msprop:DbColumnName="sensor_id" msprop:design-time-name="b879a513-66ea-4239-86a5-d946066420d0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="farm_id" msprop:FriendlyName="farm_id" msprop:DbColumnName="farm_id" msprop:design-time-name="a56dd329-2d94-4ed9-a6a1-c3f4ac2d318d">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dw_fact_measurement" msprop:DbTableName="fact_measurement" msprop:FriendlyName="fact_measurement" msprop:TableType="Table" msprop:DbSchemaName="dw" msprop:design-time-name="04d868dc-44b2-4250-a9c2-dbd2a2c83c4c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="measurement_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="measurement_id" msprop:DbColumnName="measurement_id" msprop:design-time-name="4ba0181a-ec53-4c17-8197-3ef3d7ea3c49" type="xs:int" />
+                  <xs:element name="sensor_id" msprop:FriendlyName="sensor_id" msprop:DbColumnName="sensor_id" msprop:design-time-name="695f0b58-bb6b-4b3a-af93-e6e2566bf027">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="cropcycle_id" msprop:FriendlyName="cropcycle_id" msprop:DbColumnName="cropcycle_id" msprop:design-time-name="371e1924-55dd-4812-9739-2ed14af07d0f" type="xs:int" />
+                  <xs:element name="date_id" msprop:FriendlyName="date_id" msprop:DbColumnName="date_id" msprop:design-time-name="3a49914a-9e4e-4857-9126-2a9d0cdd9d9a" type="xs:int" />
+                  <xs:element name="soil_moisture_pct" msprop:FriendlyName="soil_moisture_pct" msprop:DbColumnName="soil_moisture_pct" msprop:design-time-name="08521cf5-fb7d-42f3-97b0-8a551e93f1db" type="xs:double" minOccurs="0" />
+                  <xs:element name="soil_pH" msprop:FriendlyName="soil_pH" msprop:DbColumnName="soil_pH" msprop:design-time-name="7047083e-e16b-442f-b0a2-f6c3f7ef75aa" type="xs:double" minOccurs="0" />
+                  <xs:element name="temperature_C" msprop:FriendlyName="temperature_C" msprop:DbColumnName="temperature_C" msprop:design-time-name="92b9c29e-e2bb-4214-b66b-8754380efa6d" type="xs:double" minOccurs="0" />
+                  <xs:element name="rainfall_mm" msprop:FriendlyName="rainfall_mm" msprop:DbColumnName="rainfall_mm" msprop:design-time-name="91cac61b-2f2d-44cc-ae0c-e2338d092760" type="xs:double" minOccurs="0" />
+                  <xs:element name="humidity_pct" msprop:FriendlyName="humidity_pct" msprop:DbColumnName="humidity_pct" msprop:design-time-name="5f772da5-118d-4c9d-88eb-204bd2e16421" type="xs:double" minOccurs="0" />
+                  <xs:element name="sunlight_hours" msprop:FriendlyName="sunlight_hours" msprop:DbColumnName="sunlight_hours" msprop:design-time-name="3c799059-8c8d-46cf-b6a5-f1721dc4e9d2" type="xs:double" minOccurs="0" />
+                  <xs:element name="NDVI_index" msprop:FriendlyName="NDVI_index" msprop:DbColumnName="NDVI_index" msprop:design-time-name="dbbaca14-14c3-4ef9-841c-9cefd6d7537d" type="xs:double" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_dim_cropcycle" />
+          <xs:field xpath="cropcycle_id" />
+        </xs:unique>
+        <xs:unique name="dw_dim_date_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_dim_date" />
+          <xs:field xpath="date_id" />
+        </xs:unique>
+        <xs:unique name="dw_dim_farm_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_dim_farm" />
+          <xs:field xpath="farm_id" />
+        </xs:unique>
+        <xs:unique name="dw_dim_sensor_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_dim_sensor" />
+          <xs:field xpath="sensor_id" />
+        </xs:unique>
+        <xs:unique name="dw_fact_measurement_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dw_fact_measurement" />
+          <xs:field xpath="measurement_id" />
+        </xs:unique>
+        <xs:keyref name="FK_fact_sensor" refer="dw_dim_sensor_Constraint1">
+          <xs:selector xpath=".//dw_fact_measurement" />
+          <xs:field xpath="sensor_id" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_date" refer="dw_dim_date_Constraint1">
+          <xs:selector xpath=".//dw_fact_measurement" />
+          <xs:field xpath="date_id" />
+        </xs:keyref>
+        <xs:keyref name="FK_fact_cropcycle" refer="Constraint1">
+          <xs:selector xpath=".//dw_fact_measurement" />
+          <xs:field xpath="cropcycle_id" />
+        </xs:keyref>
+        <xs:keyref name="FK_dim_sensor_farm" refer="dw_dim_farm_Constraint1">
+          <xs:selector xpath=".//dw_dim_sensor" />
+          <xs:field xpath="farm_id" />
+        </xs:keyref>
+        <xs:keyref name="FK_dim_cropcycle_farm" refer="dw_dim_farm_Constraint1">
+          <xs:selector xpath=".//dw_dim_cropcycle" />
+          <xs:field xpath="farm_id" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <IoT_DW xmlns="" />
+  </Schema>
+</DataSourceView>

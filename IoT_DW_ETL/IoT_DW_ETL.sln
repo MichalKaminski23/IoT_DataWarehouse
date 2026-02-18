@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "IoT_DW_ETL", "IoT_DW_ETL.dtproj", "{FDCBFB02-07BF-2C2F-3E82-2656328A70AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDCBFB02-07BF-2C2F-3E82-2656328A70AD}.Development|Default.ActiveCfg = Development
+		{FDCBFB02-07BF-2C2F-3E82-2656328A70AD}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8BB6C04B-F85F-4B1C-B9A4-8BFB8965F99D}
+	EndGlobalSection
+EndGlobal

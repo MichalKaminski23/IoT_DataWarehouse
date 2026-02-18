@@ -1,0 +1,459 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="77980815-0a02-4820-9691-051b60970513" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>IoT_DW</ID>
+  <Name>IoT_DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="11" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-10377" scrolltop="22" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="91" x="28178" y="14288" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01ee0000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_cropcycle" left="5780" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3916" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004c0f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_dim_cropcycle" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_sensor" left="6238" top="12525" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_dim_sensor" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="fact_measurement" left="20" top="4702" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3360" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000200d000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_fact_measurement" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_farm" left="6238" top="7400" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="2725" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000a50a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_dim_farm" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="dim_date" left="200" top="12102" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="3149" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00004d0c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dw_dim_date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7339" top="4700" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_dim_cropcycle_farm]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="1" sourceattachpoint="4" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7738" y="7400" />
+              <point x="7738" y="5000" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3080" top="2101" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="4301" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_fact_cropcycle]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="3" sourceattachpoint="22" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5780" y="2500" />
+              <point x="4580" y="2500" />
+              <point x="4580" y="6102" />
+              <point x="3380" y="6102" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7339" top="9626" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_dim_sensor_farm]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="5" destattachpoint="4" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7738" y="10125" />
+              <point x="7738" y="12525" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3080" top="7452" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3458" height="6412" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_fact_sensor]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="3" sourceattachpoint="12" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6238" y="13464" />
+              <point x="4809" y="13464" />
+              <point x="4809" y="7752" />
+              <point x="3380" y="7752" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1301" top="9402" logicalid="10" controlid="10" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_fact_date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="4" destattachpoint="5" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1700" y="12102" />
+              <point x="1700" y="9702" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-10377</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>22</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>91</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="1c2ff5bc-4eed-4f9a-a75d-5e583645d0e3">
+      <ID>Dim Cropcycle</ID>
+      <Name>Dim Cropcycle</Name>
+      <DimensionID>Dim Cropcycle</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c34af584-d9a7-4316-81ad-a93a1d9d6f83">
+          <AttributeID>Cropcycle Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7ce84b55-d266-46ae-b366-13176cfe9eb6">
+          <AttributeID>Crop Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="87ec912f-05b3-458a-9e0e-5155360c847a">
+          <AttributeID>Irrigation Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e7971b8e-5031-44e7-8bd0-947249221060">
+          <AttributeID>Fertilizer Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8541dcf1-e870-4222-a363-a8bfee1e9f8b">
+          <AttributeID>Pesticide Usage Ml</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="78b85516-636d-42cf-a586-55297e17a315">
+          <AttributeID>Sowing Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bbd95ebf-9dc0-4b5e-9dd1-9d88091f54d5">
+          <AttributeID>Harvest Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9053e001-1734-453a-89a0-c7f454a24a6c">
+          <AttributeID>Total Days</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="aff0a977-f0ce-416e-a3cf-b33f591a8687">
+          <AttributeID>Yield Kg Per Hectare</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9361cb53-63fc-4a3a-bb01-34acdbd3e41a">
+          <AttributeID>Crop Disease Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="95c38599-898d-40a2-a724-41463906546d">
+          <AttributeID>Farm Id</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="832f2351-15fa-47c5-aee9-1b3bd533caa0">
+      <ID>Dim Date</ID>
+      <Name>Dim Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="e248064c-98c9-4e3b-9b1d-73257f2c2fae">
+          <AttributeID>Date Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="02584cef-be28-43cc-ae85-98c0280c82c3">
+          <AttributeID>Full Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="961b412c-35f3-415d-bd77-7068e6adf4fc">
+          <AttributeID>Year No</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a16df6f0-b5f9-4e03-b0fa-0b52af5226f1">
+          <AttributeID>Month No</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="03c531fc-b072-4d4a-86e0-4bb254be2164">
+          <AttributeID>Day No</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="be3f2b71-b68c-49c4-8eb6-7ec744958bab">
+      <ID>Dim Sensor</ID>
+      <Name>Dim Sensor</Name>
+      <DimensionID>Dim Sensor</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8606e49d-c81c-4195-9076-19d06cb8d4f4">
+          <AttributeID>Sensor Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5099b389-de46-4984-a0fe-16bf6b0e1bd4">
+          <AttributeID>Farm Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3a76ffd0-854c-409c-9f9c-59d7ee03bf11">
+          <AttributeID>Region</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1297dbf5-9472-4e00-a06c-0596e1d1fd89">
+          <AttributeID>Latitude</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="02e72ed3-d512-4ea6-8f1c-16e322e29867">
+          <AttributeID>Longitude</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="d70f7f13-7b5e-4b1c-b25d-ed2b34de8cb3">
+      <ID>Fact Measurement</ID>
+      <Name>Fact Measurement</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="5d0acee5-3e04-4100-9f2e-2e49f45d5451">
+          <ID>Soil Moisture Pct</ID>
+          <Name>Soil Moisture Pct</Name>
+          <Source dwd:design-time-name="ee607b7f-9e86-4aa2-96fe-17465dd65170">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f2237b0e-03a6-4947-ba9c-5d59a80ac856">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>soil_moisture_pct</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="30d433bf-f8bc-4eb8-a179-9c032f696af3">
+          <ID>Soil p H</ID>
+          <Name>Soil p H</Name>
+          <Source dwd:design-time-name="ab2b8189-7bee-417b-bd04-71b0f7d05615">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="073a48de-739a-4d0b-a5de-6a6e9599eb36">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>soil_pH</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="daf7c7f8-4966-4ed2-aecc-b09daebd9090">
+          <ID>Temperature C</ID>
+          <Name>Temperature C</Name>
+          <Source dwd:design-time-name="bdfdfce9-65d0-4cad-852a-3ea7228792da">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9ab72718-c617-4667-b2c9-5ab8074c21cd">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>temperature_C</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="43f5fdfe-ad97-47a8-8a66-2e7048a6db8c">
+          <ID>Rainfall Mm</ID>
+          <Name>Rainfall Mm</Name>
+          <Source dwd:design-time-name="a67ebc33-fc6c-43fe-9a5d-9cc8f692ad3c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0cbf52d4-0a2d-422b-a28b-b06bfb4398be">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>rainfall_mm</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="bac9e6f0-d3cc-4788-8f04-9566ca6d6e6e">
+          <ID>Humidity Pct</ID>
+          <Name>Humidity Pct</Name>
+          <Source dwd:design-time-name="5faede62-bcf9-4b3a-9a87-9395ff007efa">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="0d7b49ff-c7d6-4ca5-ab69-7f75e039f6a1">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>humidity_pct</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9afb2441-7a1d-4ef4-9184-ff2bf066d995">
+          <ID>Sunlight Hours</ID>
+          <Name>Sunlight Hours</Name>
+          <Source dwd:design-time-name="7878caf1-9537-4817-a2b4-1e2b88c7f3bf">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="59f00157-eda2-4ed4-a431-2211d1998844">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>sunlight_hours</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1fd8788b-774b-4ae6-9968-270211e35226">
+          <ID>NDVI Index</ID>
+          <Name>NDVI Index</Name>
+          <Source dwd:design-time-name="e16cad2c-4701-4d90-b959-0bd375c23d0b">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2e526203-2ef5-499b-a5f4-35f9197ff172">
+              <TableID>dw_fact_measurement</TableID>
+              <ColumnID>NDVI_index</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e5a85281-b782-4fe0-8c09-26951130295c">
+          <ID>Fact Measurement Count</ID>
+          <Name>Fact Measurement Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="b1a25274-c63a-4ee2-bee4-40c7f8e0dad9">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="d377bcd0-b25d-47d9-9a0c-10ead6f86d29">
+              <TableID>dw_fact_measurement</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e6e8640c-ab17-41c6-96d9-778d9bba4e0a">
+          <CubeDimensionID>Dim Cropcycle</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="db7521b4-dcb4-44ec-94c1-c45b06643f15">
+              <AttributeID>Cropcycle Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8ec29b84-c708-4497-83d8-4f619ef545f1">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="92e3fac7-3b04-4e0e-be76-98ed7bec652d">
+                    <TableID>dw_fact_measurement</TableID>
+                    <ColumnID>cropcycle_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e91447cf-4bd9-4ba7-a80c-8af8a9bf0588">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="cdc30a0e-1bf6-4ed3-8782-71b96f767d13">
+              <AttributeID>Date Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a5a3ce82-7ec4-4d5c-99a0-c3f04e8e1b65">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6abed4bf-bb61-4a0e-b4c9-6a19c05f3a08">
+                    <TableID>dw_fact_measurement</TableID>
+                    <ColumnID>date_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9e22c972-156c-44b2-86c8-48febb298d19">
+          <CubeDimensionID>Dim Sensor</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6e9cc109-8179-41a1-9a2d-cc5f3d01d1d7">
+              <AttributeID>Sensor Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="33d0c360-86d9-42f7-8ddb-e58984b20d90">
+                  <DataType>WChar</DataType>
+                  <DataSize>50</DataSize>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="ca8b449c-5d0a-488d-86ae-c27d8c8d31b3">
+                    <TableID>dw_fact_measurement</TableID>
+                    <ColumnID>sensor_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="b2b34ea6-6e06-43a5-8bd0-e018a23eb8cb">
+    <DataSourceViewID>IoT_DW</DataSourceViewID>
+  </Source>
+</Cube>
